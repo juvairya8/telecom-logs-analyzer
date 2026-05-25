@@ -1,0 +1,20 @@
+services:
+  telecom-log-analyzer:
+    build: .
+    container_name: telecom-log-analyzer
+
+    # Run the analysis+report generation against an example file.
+    # You can change LOG_INPUT_FILE and outputs will persist to mounted volume.
+    environment:
+      # Windows path: just relative inside container; escape handled by YAML.
+      - LOG_INPUT_FILE=data/raw_logs/10.1.1.16 Switch logs.txt
+
+    volumes:
+      - ./data:/app/data
+
+    # Default command for demo:
+    # Generates *_report.html and corresponding *_phase4_result.json under data/reports
+    command: >-
+      --input "${LOG_INPUT_FILE}"
+      --output-dir data/reports
+

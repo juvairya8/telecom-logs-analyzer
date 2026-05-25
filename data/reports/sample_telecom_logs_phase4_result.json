@@ -1,0 +1,163 @@
+{
+  "status": "success",
+  "phase": "Phase 4 - Data Analyzer Agent",
+  "log_type": "network",
+  "parser_type": "cisco",
+  "generated_at": "2026-05-14T13:24:29Z",
+  "summary": {
+    "total_rows": 14,
+    "parsed_events": 13,
+    "unique_interfaces": 2,
+    "unique_users": 4,
+    "unique_log_types": 1,
+    "log_family_counts": {
+      "cisco": 13,
+      "cisco_partial": 1
+    },
+    "event_summary_top_10": [
+      {
+        "event_code": "LINK-3-UPDOWN",
+        "count": 5
+      },
+      {
+        "event_code": "SEC_LOGIN-4-LOGIN_FAILED",
+        "count": 3
+      },
+      {
+        "event_code": "LINEPROTO-5-UPDOWN",
+        "count": 1
+      },
+      {
+        "event_code": "SEC_LOGIN-5-LOGIN_SUCCESS",
+        "count": 1
+      },
+      {
+        "event_code": "SMART_LIC-3-EVAL_EXPIRED_WARNING",
+        "count": 1
+      },
+      {
+        "event_code": "SYS-5-CONFIG_I",
+        "count": 1
+      },
+      {
+        "event_code": "SYS-3-CPU_HOG",
+        "count": 1
+      }
+    ],
+    "severity_summary": [
+      {
+        "severity": 3.0,
+        "count": 7
+      },
+      {
+        "severity": 4.0,
+        "count": 3
+      },
+      {
+        "severity": 5.0,
+        "count": 3
+      }
+    ],
+    "top_interfaces_10": [
+      {
+        "interface": "GigabitEthernet1/0/2",
+        "count": 4
+      },
+      {
+        "interface": "GigabitEthernet1/0/1",
+        "count": 2
+      }
+    ],
+    "top_users_10": [
+      {
+        "username": "admin_jv",
+        "count": 1
+      },
+      {
+        "username": "unknown_user",
+        "count": 1
+      },
+      {
+        "username": "root",
+        "count": 1
+      },
+      {
+        "username": "support",
+        "count": 1
+      }
+    ],
+    "process_hog_stats": {}
+  },
+  "anomalies": [
+    {
+      "issue_type": "Interface Flap",
+      "severity": "High",
+      "entity": "GigabitEthernet1/0/2",
+      "evidence": "4 up/down or line protocol state changes found",
+      "recommendation": "Check cable, SFP/transceiver, remote peer, interface counters, speed/duplex, and port-channel configuration.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Config Change",
+      "severity": "Medium",
+      "entity": "Unknown user",
+      "evidence": "Configured from console by admin_jv on vty0 (192.168.1.50)",
+      "recommendation": "Validate user, source IP, change ticket, configuration diff, and whether the change aligns with maintenance window.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "License Warning",
+      "severity": "Low",
+      "entity": "Unknown device",
+      "evidence": "Evaluation period expired for feature 'IP_Base'. Please register.",
+      "recommendation": "Check Cisco Smart Licensing registration, entitlement status, and renewal/registration path.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=None, interface=None, user=None, score=-0.0765",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "Log Buffer (8192 bytes):",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=LINEPROTO-5-UPDOWN, interface=GigabitEthernet1/0/1, user=None, score=-0.0015",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "*May 10 08:15:23.112: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet1/0/1, changed state to down",
+      "detector": "ml_isolation_forest"
+    }
+  ],
+  "recommendations": [
+    {
+      "issue_type": "Interface Flap",
+      "recommended_action": "Check cable, SFP/transceiver, remote peer, interface counters, speed/duplex, and port-channel configuration."
+    },
+    {
+      "issue_type": "Config Change",
+      "recommended_action": "Validate user, source IP, change ticket, configuration diff, and whether the change aligns with maintenance window."
+    },
+    {
+      "issue_type": "License Warning",
+      "recommended_action": "Check Cisco Smart Licensing registration, entitlement status, and renewal/registration path."
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "recommended_action": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file."
+    }
+  ],
+  "output_files": {
+    "parsed_csv": "data\\reports\\sample_telecom_logs_phase4_parsed.csv",
+    "result_json": "data\\reports\\sample_telecom_logs_phase4_result.json"
+  },
+  "errors": [],
+  "routing": {
+    "log_type": "network",
+    "parser_type": "cisco",
+    "reason": "Priority routing selected: network",
+    "scores": "{'network': 4, 'system': 0, 'security': 3}",
+    "cisco_syslog_hits": "13"
+  }
+}

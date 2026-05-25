@@ -1,0 +1,747 @@
+{
+  "status": "success",
+  "phase": "Phase 4 - Data Analyzer Agent",
+  "log_type": "network",
+  "parser_type": "cisco",
+  "generated_at": "2026-05-14T13:33:34Z",
+  "summary": {
+    "total_rows": 456,
+    "parsed_events": 413,
+    "unique_interfaces": 66,
+    "unique_users": 3,
+    "unique_log_types": 1,
+    "log_family_counts": {
+      "cisco": 413,
+      "cisco_partial": 43
+    },
+    "event_summary_top_10": [
+      {
+        "event_code": "LINK-3-UPDOWN",
+        "count": 89
+      },
+      {
+        "event_code": "LINEPROTO-5-UPDOWN",
+        "count": 61
+      },
+      {
+        "event_code": "SEC_LOGIN-5-LOGIN_SUCCESS",
+        "count": 34
+      },
+      {
+        "event_code": "SYS-6-LOGOUT",
+        "count": 33
+      },
+      {
+        "event_code": "SYS-6-TTY_EXPIRE_TIMER",
+        "count": 30
+      },
+      {
+        "event_code": "TRANSCEIVER-6-INSERTED",
+        "count": 24
+      },
+      {
+        "event_code": "SW_MATM-4-MACFLAP_NOTIF",
+        "count": 10
+      },
+      {
+        "event_code": "SYS-5-CONFIG_I",
+        "count": 7
+      },
+      {
+        "event_code": "IOSXE_OIR-6-INSCARD",
+        "count": 6
+      },
+      {
+        "event_code": "IOSXE_OIR-6-ONLINECARD",
+        "count": 6
+      }
+    ],
+    "severity_summary": [
+      {
+        "severity": 2.0,
+        "count": 1
+      },
+      {
+        "severity": 3.0,
+        "count": 97
+      },
+      {
+        "severity": 4.0,
+        "count": 16
+      },
+      {
+        "severity": 5.0,
+        "count": 129
+      },
+      {
+        "severity": 6.0,
+        "count": 169
+      },
+      {
+        "severity": 7.0,
+        "count": 1
+      }
+    ],
+    "top_interfaces_10": [
+      {
+        "interface": "TwentyFiveGigE1/0/8",
+        "count": 15
+      },
+      {
+        "interface": "TwentyFiveGigE1/0/2",
+        "count": 15
+      },
+      {
+        "interface": "TwentyFiveGigE1/0/21",
+        "count": 9
+      },
+      {
+        "interface": "TwentyFiveGigE1/0/6",
+        "count": 7
+      },
+      {
+        "interface": "TwentyFiveGigE2/0/1",
+        "count": 3
+      },
+      {
+        "interface": "HundredGigE1/0/27",
+        "count": 3
+      },
+      {
+        "interface": "TwentyFiveGigE1/0/4",
+        "count": 3
+      },
+      {
+        "interface": "TwentyFiveGigE1/0/5",
+        "count": 3
+      },
+      {
+        "interface": "TwentyFiveGigE1/0/7",
+        "count": 3
+      },
+      {
+        "interface": "TwentyFiveGigE1/0/1",
+        "count": 3
+      }
+    ],
+    "top_users_10": [
+      {
+        "username": "naving",
+        "count": 53
+      },
+      {
+        "username": "nguna",
+        "count": 6
+      },
+      {
+        "username": "divakard",
+        "count": 5
+      }
+    ],
+    "process_hog_stats": {}
+  },
+  "anomalies": [
+    {
+      "issue_type": "Interface Flap",
+      "severity": "High",
+      "entity": "TwentyFiveGigE1/0/2",
+      "evidence": "15 up/down or line protocol state changes found",
+      "recommendation": "Check cable, SFP/transceiver, remote peer, interface counters, speed/duplex, and port-channel configuration.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Interface Flap",
+      "severity": "High",
+      "entity": "TwentyFiveGigE1/0/21",
+      "evidence": "9 up/down or line protocol state changes found",
+      "recommendation": "Check cable, SFP/transceiver, remote peer, interface counters, speed/duplex, and port-channel configuration.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Interface Flap",
+      "severity": "High",
+      "entity": "TwentyFiveGigE1/0/6",
+      "evidence": "7 up/down or line protocol state changes found",
+      "recommendation": "Check cable, SFP/transceiver, remote peer, interface counters, speed/duplex, and port-channel configuration.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Interface Flap",
+      "severity": "High",
+      "entity": "TwentyFiveGigE1/0/8",
+      "evidence": "15 up/down or line protocol state changes found",
+      "recommendation": "Check cable, SFP/transceiver, remote peer, interface counters, speed/duplex, and port-channel configuration.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "MAC Flap",
+      "severity": "Critical",
+      "entity": "286b.357a.7cc7",
+      "evidence": "Host 286b.357a.7cc7 in vlan 2003 is flapping between port Po1 and port Po4",
+      "recommendation": "Check L2 loop, STP topology, duplicate uplinks, port-channel consistency, VLAN design, and connected endpoint movement.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "MAC Flap",
+      "severity": "Critical",
+      "entity": "3ce9.f7af.2161",
+      "evidence": "Host 3ce9.f7af.2161 in vlan 2003 is flapping between port Po1 and port Po4",
+      "recommendation": "Check L2 loop, STP topology, duplicate uplinks, port-channel consistency, VLAN design, and connected endpoint movement.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "MAC Flap",
+      "severity": "Critical",
+      "entity": "3c21.9cce.63cd",
+      "evidence": "Host 3c21.9cce.63cd in vlan 2003 is flapping between port Po3 and port Po4",
+      "recommendation": "Check L2 loop, STP topology, duplicate uplinks, port-channel consistency, VLAN design, and connected endpoint movement.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "MAC Flap",
+      "severity": "Critical",
+      "entity": "286b.3578.3f25",
+      "evidence": "Host 286b.3578.3f25 in vlan 2003 is flapping between port Po1 and port Po3",
+      "recommendation": "Check L2 loop, STP topology, duplicate uplinks, port-channel consistency, VLAN design, and connected endpoint movement.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "MAC Flap",
+      "severity": "Critical",
+      "entity": "f8ce.075e.30ae",
+      "evidence": "Host f8ce.075e.30ae in vlan 1519 is flapping between port Po1 and port Twe2/0/1",
+      "recommendation": "Check L2 loop, STP topology, duplicate uplinks, port-channel consistency, VLAN design, and connected endpoint movement.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "MAC Flap",
+      "severity": "Critical",
+      "entity": "286b.357d.ff19",
+      "evidence": "Host 286b.357d.ff19 in vlan 2003 is flapping between port Po1 and port Twe2/0/1",
+      "recommendation": "Check L2 loop, STP topology, duplicate uplinks, port-channel consistency, VLAN design, and connected endpoint movement.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "MAC Flap",
+      "severity": "Critical",
+      "entity": "00a5.544d.194e",
+      "evidence": "Host 00a5.544d.194e in vlan 2003 is flapping between port Po1 and port Po4",
+      "recommendation": "Check L2 loop, STP topology, duplicate uplinks, port-channel consistency, VLAN design, and connected endpoint movement.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "MAC Flap",
+      "severity": "Critical",
+      "entity": "0072.ee77.ecd2",
+      "evidence": "Host 0072.ee77.ecd2 in vlan 2003 is flapping between port Po1 and port Po3",
+      "recommendation": "Check L2 loop, STP topology, duplicate uplinks, port-channel consistency, VLAN design, and connected endpoint movement.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "MAC Flap",
+      "severity": "Critical",
+      "entity": "b0a4.6016.d2f3",
+      "evidence": "Host b0a4.6016.d2f3 in vlan 2003 is flapping between port Po4 and port Twe2/0/1",
+      "recommendation": "Check L2 loop, STP topology, duplicate uplinks, port-channel consistency, VLAN design, and connected endpoint movement.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "MAC Flap",
+      "severity": "Critical",
+      "entity": "286b.357b.294c",
+      "evidence": "Host 286b.357b.294c in vlan 2003 is flapping between port Po1 and port Po4",
+      "recommendation": "Check L2 loop, STP topology, duplicate uplinks, port-channel consistency, VLAN design, and connected endpoint movement.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Config Change",
+      "severity": "Medium",
+      "entity": "Unknown user",
+      "evidence": "Configured programmatically by process MGMT VRF Process from console as vty0",
+      "recommendation": "Validate user, source IP, change ticket, configuration diff, and whether the change aligns with maintenance window.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Config Change",
+      "severity": "Medium",
+      "entity": "Unknown user",
+      "evidence": "Configured programmatically by process MGMT VRF Process from console as vty0",
+      "recommendation": "Validate user, source IP, change ticket, configuration diff, and whether the change aligns with maintenance window.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Config Change",
+      "severity": "Medium",
+      "entity": "Unknown user",
+      "evidence": "Configured programmatically by process MGMT VRF Process from console as vty0",
+      "recommendation": "Validate user, source IP, change ticket, configuration diff, and whether the change aligns with maintenance window.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Config Change",
+      "severity": "Medium",
+      "entity": "Unknown user",
+      "evidence": "Console logging disabled",
+      "recommendation": "Validate user, source IP, change ticket, configuration diff, and whether the change aligns with maintenance window.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Config Change",
+      "severity": "Medium",
+      "entity": "Unknown user",
+      "evidence": "Configured from memory by console",
+      "recommendation": "Validate user, source IP, change ticket, configuration diff, and whether the change aligns with maintenance window.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Config Change",
+      "severity": "Medium",
+      "entity": "Unknown user",
+      "evidence": "Configured programmatically by process CPP MQC QoS Policy manager from console as vty1",
+      "recommendation": "Validate user, source IP, change ticket, configuration diff, and whether the change aligns with maintenance window.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Config Change",
+      "severity": "Medium",
+      "entity": "Unknown user",
+      "evidence": "Configured from console by naving on vty0 (10.110.5.155)",
+      "recommendation": "Validate user, source IP, change ticket, configuration diff, and whether the change aligns with maintenance window.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Config Change",
+      "severity": "Medium",
+      "entity": "Unknown user",
+      "evidence": "Configured from console by nguna on vty0 (10.110.5.153)",
+      "recommendation": "Validate user, source IP, change ticket, configuration diff, and whether the change aligns with maintenance window.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Config Change",
+      "severity": "Medium",
+      "entity": "Unknown user",
+      "evidence": "Configured from console by nguna on vty0 (10.110.5.153)",
+      "recommendation": "Validate user, source IP, change ticket, configuration diff, and whether the change aligns with maintenance window.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Config Change",
+      "severity": "Medium",
+      "entity": "Unknown user",
+      "evidence": "Configured from console by nguna on vty0 (10.110.5.153)",
+      "recommendation": "Validate user, source IP, change ticket, configuration diff, and whether the change aligns with maintenance window.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Config Change",
+      "severity": "Medium",
+      "entity": "Unknown user",
+      "evidence": "Configured from console by nguna on vty0 (10.110.5.251)",
+      "recommendation": "Validate user, source IP, change ticket, configuration diff, and whether the change aligns with maintenance window.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Config Change",
+      "severity": "Medium",
+      "entity": "Unknown user",
+      "evidence": "Configured from console by nguna on vty0 (10.110.5.251)",
+      "recommendation": "Validate user, source IP, change ticket, configuration diff, and whether the change aligns with maintenance window.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Unsupported Transceiver",
+      "severity": "High",
+      "entity": "Unknown interface",
+      "evidence": "Chassis 1 R0/0: iomd: Detected for transceiver module in TwentyFiveGigE1/0/20, module disabled",
+      "recommendation": "Replace with supported optics or verify vendor compatibility and platform transceiver support matrix.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "License Warning",
+      "severity": "Low",
+      "entity": "Unknown device",
+      "evidence": "Evaluation period expired on Jan 14 09:07:59 2022 KSA",
+      "recommendation": "Check Cisco Smart Licensing registration, entitlement status, and renewal/registration path.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "License Warning",
+      "severity": "Low",
+      "entity": "Unknown device",
+      "evidence": "Evaluation period expired on Jan 14 09:07:59 2022 KSA",
+      "recommendation": "Check Cisco Smart Licensing registration, entitlement status, and renewal/registration path.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "License Warning",
+      "severity": "Low",
+      "entity": "Unknown device",
+      "evidence": "Evaluation period expired on Jan 14 09:07:59 2022 KSA",
+      "recommendation": "Check Cisco Smart Licensing registration, entitlement status, and renewal/registration path.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "License Warning",
+      "severity": "Low",
+      "entity": "Unknown device",
+      "evidence": "Evaluation period expired on Jan 14 09:07:59 2022 KSA",
+      "recommendation": "Check Cisco Smart Licensing registration, entitlement status, and renewal/registration path.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "License Warning",
+      "severity": "Low",
+      "entity": "Unknown device",
+      "evidence": "Evaluation period expired on Jan 14 09:07:59 2022 KSA",
+      "recommendation": "Check Cisco Smart Licensing registration, entitlement status, and renewal/registration path.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Login Burst",
+      "severity": "Medium",
+      "entity": "naving",
+      "evidence": "28 successful logins detected",
+      "recommendation": "Verify user activity, source IP, AAA logs, access policy, and check for scripted or unauthorized login attempts.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=PKI-2-NON_AUTHORITATIVE_CLOCK, interface=None, user=None, score=-0.0879",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "*Aug 16 16:46:42.901: %PKI-2-NON_AUTHORITATIVE_CLOCK: PKI functions can not be initialized until an authoritative time source, like NTP, can be obtained.",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=AAAA-4-CLI_DEPRECATED, interface=None, user=None, score=-0.0800",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "*Aug 16 16:46:26.449: %AAAA-4-CLI_DEPRECATED: WARNING: Command has been added to the configuration using a type 7 password. However, type 7 passwords will soon be deprecated. Migrate to a supported password type",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=AAAA-4-CLI_DEPRECATED, interface=None, user=None, score=-0.0800",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "*Aug 16 16:46:26.449: %AAAA-4-CLI_DEPRECATED: WARNING: Command has been added to the configuration using a type 7 password. However, type 7 passwords will soon be deprecated. Migrate to a supported password type",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=AAAA-4-CLI_DEPRECATED, interface=None, user=None, score=-0.0800",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "*Aug 16 16:46:26.449: %AAAA-4-CLI_DEPRECATED: WARNING: Command has been added to the configuration using a type 7 password. However, type 7 passwords will soon be deprecated. Migrate to a supported password type",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=AAAA-4-CLI_DEPRECATED, interface=None, user=None, score=-0.0800",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "*Aug 16 16:46:26.450: %AAAA-4-CLI_DEPRECATED: WARNING: Command has been added to the configuration using a type 7 password. However, type 7 passwords will soon be deprecated. Migrate to a supported password type",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=None, interface=None, user=None, score=-0.0728",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "RD01AGFLB1R25S01#",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=None, interface=None, user=None, score=-0.0616",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "Syslog logging: enabled (0 messages dropped, 2 messages rate-limited, 0 flushes, 0 overruns, xml disabled, filtering disabled)",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=None, interface=None, user=None, score=-0.0598",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "*12:21:37.057 KSA Wed Sep 17 2025",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=LINK-3-UPDOWN, interface=Port-channel3, user=None, score=-0.0511",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "*Aug 17 06:24:29.276: %LINK-3-UPDOWN: Interface Port-channel3, changed state to up",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=TRANSCEIVER-3-NOT_SUPPORTED, interface=None, user=None, score=-0.0449",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "*Aug 16 16:50:24.880: %TRANSCEIVER-3-NOT_SUPPORTED: Chassis 1 R0/0: iomd: Detected for transceiver module in TwentyFiveGigE1/0/20, module disabled",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=None, interface=None, user=None, score=-0.0377",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "Cisco IOS Software [Amsterdam], Catalyst L3 Switch Software (CAT9K_IOSXE), Version 17.3.1, RELEASE SOFTWARE (fc5)",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=LINK-3-UPDOWN, interface=EOBC10/1, user=None, score=-0.0339",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "*Aug 16 16:46:23.119: %LINK-3-UPDOWN: Interface EOBC10/1, changed state to up",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=LINK-3-UPDOWN, interface=LIIN10/2, user=None, score=-0.0339",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "*Aug 16 16:46:23.868: %LINK-3-UPDOWN: Interface LIIN10/2, changed state to up",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=SEC_LOGIN-5-LOGIN_SUCCESS, interface=None, user=divakard, score=-0.0256",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "*Sep 17 09:20:44.622: %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: divakard] [Source: 10.110.5.251] [localport: 22] at 12:20:44 KSA Wed Sep 17 2025",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=None, interface=None, user=None, score=-0.0223",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "sh logg",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=SEC_LOGIN-5-LOGIN_SUCCESS, interface=None, user=divakard, score=-0.0206",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "*Aug 19 13:43:52.915: %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: divakard] [Source: 10.110.5.157] [localport: 22] at 16:43:52 KSA Tue Aug 19 2025",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=SYS-3-HARIKARI, interface=None, user=None, score=-0.0201",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "*Aug 16 16:46:23.187: %SYS-3-HARIKARI: Process pki_app top-level routine exited",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=None, interface=None, user=None, score=-0.0198",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "*Aug 16 16:46:25.712: %CNS IQ:0.3 ID:2 Changed:[RD01AGFLB1R25S01]",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=None, interface=None, user=None, score=-0.0198",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "*Aug 16 16:46:25.712: %CNS IQ:0.1 ID:0 Changed:[RD01AGFLB1R25S01]",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=None, interface=None, user=None, score=-0.0198",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "*Aug 16 16:46:25.712: %CNS IQ:0.2 ID:1 Changed:[RD01AGFLB1R25S01]",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=SEC_LOGIN-5-LOGIN_SUCCESS, interface=None, user=divakard, score=-0.0187",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "*Aug 19 14:43:06.283: %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: divakard] [Source: 10.110.5.153] [localport: 22] at 17:43:06 KSA Tue Aug 19 2025",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=LINK-3-UPDOWN, interface=Lsmpi10/3, user=None, score=-0.0173",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "*Aug 16 16:46:23.119: %LINK-3-UPDOWN: Interface Lsmpi10/3, changed state to up",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=None, interface=None, user=None, score=-0.0149",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "RD01AGFLB1R25S01#sh clock",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=None, interface=None, user=None, score=-0.0137",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "*Aug 16 16:46:22.313: BFD: brace register success",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=SYS-6-TTY_EXPIRE_TIMER, interface=None, user=divakard, score=-0.0123",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "*Aug 19 14:59:55.750: %SYS-6-TTY_EXPIRE_TIMER: (exec timer expired, tty 2 (10.110.5.153)), user divakard",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=SEC_LOGIN-5-LOGIN_SUCCESS, interface=None, user=nguna, score=-0.0121",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "*Aug 19 17:14:50.955: %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: nguna] [Source: 10.110.5.251] [localport: 22] at 20:14:50 KSA Tue Aug 19 2025",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=SYS-6-TTY_EXPIRE_TIMER, interface=None, user=divakard, score=-0.0112",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "*Aug 19 13:51:10.305: %SYS-6-TTY_EXPIRE_TIMER: (exec timer expired, tty 2 (10.110.5.157)), user divakard",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=LINK-5-CHANGED, interface=Vlan1, user=None, score=-0.0057",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "*Aug 16 16:46:28.216: %LINK-5-CHANGED: Interface Vlan1, changed state to administratively down",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=SYS-6-CLOCKUPDATE, interface=None, user=None, score=-0.0055",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "*Aug 16 16:46:25.735: %SYS-6-CLOCKUPDATE: System clock has been updated from 16:46:25 UTC Sat Aug 16 2025 to 19:46:25 KSA Sat Aug 16 2025, configured from console by vty0.",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=LINK-3-UPDOWN, interface=TwentyFiveGigE1/0/2, user=None, score=-0.0019",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "*Aug 23 05:58:30.560: %LINK-3-UPDOWN: Interface TwentyFiveGigE1/0/2, changed state to up",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=LINK-3-UPDOWN, interface=TwentyFiveGigE1/0/8, user=None, score=-0.0019",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "*Aug 23 05:58:30.921: %LINK-3-UPDOWN: Interface TwentyFiveGigE1/0/8, changed state to up",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=SW_MATM-4-MACFLAP_NOTIF, interface=None, user=None, score=-0.0015",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "*Sep  8 08:44:09.732: %SW_MATM-4-MACFLAP_NOTIF: Host 286b.357d.ff19 in vlan 2003 is flapping between port Po1 and port Twe2/0/1",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=SEC_LOGIN-5-LOGIN_SUCCESS, interface=None, user=nguna, score=-0.0008",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "*Aug 19 16:59:46.674: %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: nguna] [Source: 10.110.5.251] [localport: 22] at 19:59:46 KSA Tue Aug 19 2025",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=None, interface=None, user=None, score=-0.0007",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "=~=~=~=~=~=~=~=~=~=~=~= PuTTY log 2025.09.17 14:39:37 =~=~=~=~=~=~=~=~=~=~=~=",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=LINEPROTO-5-UPDOWN, interface=Port-channel3, user=None, score=-0.0003",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "*Aug 17 06:24:30.276: %LINEPROTO-5-UPDOWN: Line protocol on Interface Port-channel3, changed state to up",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=LINK-3-UPDOWN, interface=TwentyFiveGigE1/0/8, user=None, score=-0.0001",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "*Aug 23 05:54:58.593: %LINK-3-UPDOWN: Interface TwentyFiveGigE1/0/8, changed state to down",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=LINK-3-UPDOWN, interface=TwentyFiveGigE1/0/2, user=None, score=-0.0001",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "*Aug 23 05:54:58.574: %LINK-3-UPDOWN: Interface TwentyFiveGigE1/0/2, changed state to down",
+      "detector": "ml_isolation_forest"
+    }
+  ],
+  "recommendations": [
+    {
+      "issue_type": "Interface Flap",
+      "recommended_action": "Check cable, SFP/transceiver, remote peer, interface counters, speed/duplex, and port-channel configuration."
+    },
+    {
+      "issue_type": "MAC Flap",
+      "recommended_action": "Check L2 loop, STP topology, duplicate uplinks, port-channel consistency, VLAN design, and connected endpoint movement."
+    },
+    {
+      "issue_type": "Config Change",
+      "recommended_action": "Validate user, source IP, change ticket, configuration diff, and whether the change aligns with maintenance window."
+    },
+    {
+      "issue_type": "Unsupported Transceiver",
+      "recommended_action": "Replace with supported optics or verify vendor compatibility and platform transceiver support matrix."
+    },
+    {
+      "issue_type": "License Warning",
+      "recommended_action": "Check Cisco Smart Licensing registration, entitlement status, and renewal/registration path."
+    },
+    {
+      "issue_type": "Login Burst",
+      "recommended_action": "Verify user activity, source IP, AAA logs, access policy, and check for scripted or unauthorized login attempts."
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "recommended_action": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file."
+    }
+  ],
+  "output_files": {
+    "parsed_csv": "C:\\Users\\ABCD\\Documents\\telecom-log-analyzer\\data\\phase4_outputs\\10.1.3.17 - Recent switch logs_phase4_parsed.csv",
+    "result_json": "C:\\Users\\ABCD\\Documents\\telecom-log-analyzer\\data\\phase4_outputs\\10.1.3.17 - Recent switch logs_phase4_result.json"
+  },
+  "errors": [],
+  "routing": {
+    "log_type": "network",
+    "parser_type": "cisco",
+    "reason": "Priority routing selected: network",
+    "scores": "{'network': 5, 'system': 0, 'security': 4}",
+    "cisco_syslog_hits": "413"
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "status": "success",
+  "phase": "Phase 4 - Data Analyzer Agent",
+  "log_type": "network",
+  "parser_type": "cisco",
+  "generated_at": "2026-05-23T18:39:11Z",
+  "summary": {
+    "total_rows": 42,
+    "parsed_events": 39,
+    "unique_interfaces": 4,
+    "unique_users": 1,
+    "unique_log_types": 1,
+    "log_family_counts": {
+      "cisco": 39,
+      "cisco_partial": 3
+    },
+    "event_summary_top_10": [
+      {
+        "event_code": "LINEPROTO-5-UPDOWN",
+        "count": 11
+      },
+      {
+        "event_code": "LINK-3-UPDOWN",
+        "count": 11
+      },
+      {
+        "event_code": "SMART_LIC-3-EVAL_EXPIRED_WARNING",
+        "count": 5
+      },
+      {
+        "event_code": "SEC_LOGIN-5-LOGIN_SUCCESS",
+        "count": 3
+      },
+      {
+        "event_code": "SYS-6-LOGOUT",
+        "count": 2
+      },
+      {
+        "event_code": "SYS-6-TTY_EXPIRE_TIMER",
+        "count": 2
+      },
+      {
+        "event_code": "ILPOWER-5-DETECT",
+        "count": 1
+      },
+      {
+        "event_code": "ILPOWER-5-IEEE_DISCONNECT",
+        "count": 1
+      },
+      {
+        "event_code": "ILPOWER-5-POWER_GRANTED",
+        "count": 1
+      },
+      {
+        "event_code": "SYS-5-CONFIG_I",
+        "count": 1
+      }
+    ],
+    "severity_summary": [
+      {
+        "severity": 3.0,
+        "count": 16
+      },
+      {
+        "severity": 5.0,
+        "count": 19
+      },
+      {
+        "severity": 6.0,
+        "count": 4
+      }
+    ],
+    "top_interfaces_10": [
+      {
+        "interface": "GigabitEthernet1/0/7",
+        "count": 15
+      },
+      {
+        "interface": "GigabitEthernet1/0/17",
+        "count": 6
+      },
+      {
+        "interface": "Gi1/0/17",
+        "count": 3
+      },
+      {
+        "interface": "GigabitEthernet1/0/9",
+        "count": 2
+      }
+    ],
+    "top_users_10": [
+      {
+        "username": "divakard",
+        "count": 5
+      }
+    ],
+    "process_hog_stats": {}
+  },
+  "anomalies": [
+    {
+      "issue_type": "Interface Flap",
+      "severity": "High",
+      "entity": "GigabitEthernet1/0/17",
+      "evidence": "6 up/down or line protocol state changes found",
+      "recommendation": "Check cable, SFP/transceiver, remote peer, interface counters, speed/duplex, and port-channel configuration.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Interface Flap",
+      "severity": "High",
+      "entity": "GigabitEthernet1/0/7",
+      "evidence": "15 up/down or line protocol state changes found",
+      "recommendation": "Check cable, SFP/transceiver, remote peer, interface counters, speed/duplex, and port-channel configuration.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Config Change",
+      "severity": "Medium",
+      "entity": "Unknown user",
+      "evidence": "Configured from console by divakard on vty0 (10.110.5.251)",
+      "recommendation": "Validate user, source IP, change ticket, configuration diff, and whether the change aligns with maintenance window.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "License Warning",
+      "severity": "Low",
+      "entity": "Unknown device",
+      "evidence": "Evaluation period expired on Mar 23 09:40:24 2022 KSA",
+      "recommendation": "Check Cisco Smart Licensing registration, entitlement status, and renewal/registration path.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "License Warning",
+      "severity": "Low",
+      "entity": "Unknown device",
+      "evidence": "Evaluation period expired on Mar 23 09:40:24 2022 KSA",
+      "recommendation": "Check Cisco Smart Licensing registration, entitlement status, and renewal/registration path.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "License Warning",
+      "severity": "Low",
+      "entity": "Unknown device",
+      "evidence": "Evaluation period expired on Mar 23 09:40:24 2022 KSA",
+      "recommendation": "Check Cisco Smart Licensing registration, entitlement status, and renewal/registration path.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "License Warning",
+      "severity": "Low",
+      "entity": "Unknown device",
+      "evidence": "Evaluation period expired on Mar 23 09:40:24 2022 KSA",
+      "recommendation": "Check Cisco Smart Licensing registration, entitlement status, and renewal/registration path.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "License Warning",
+      "severity": "Low",
+      "entity": "Unknown device",
+      "evidence": "Evaluation period expired on Mar 23 09:40:24 2022 KSA",
+      "recommendation": "Check Cisco Smart Licensing registration, entitlement status, and renewal/registration path.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=None, interface=None, user=None, score=-0.0400",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "Log Buffer (4096 bytes):",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=None, interface=None, user=None, score=-0.0059",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "IT01ASFLB2R7S01#",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=None, interface=None, user=None, score=-0.0059",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "IT01ASFLB2R7S01#",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=SEC_LOGIN-5-LOGIN_SUCCESS, interface=None, user=divakard, score=-0.0048",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "*Sep 17 07:21:50.408: %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: divakard] [Source: 10.110.5.251] [localport: 22] at 10:21:50 KSA Wed Sep 17 2025",
+      "detector": "ml_isolation_forest"
+    }
+  ],
+  "recommendations": [
+    {
+      "issue_type": "Interface Flap",
+      "recommended_action": "Check cable, SFP/transceiver, remote peer, interface counters, speed/duplex, and port-channel configuration."
+    },
+    {
+      "issue_type": "Config Change",
+      "recommended_action": "Validate user, source IP, change ticket, configuration diff, and whether the change aligns with maintenance window."
+    },
+    {
+      "issue_type": "License Warning",
+      "recommended_action": "Check Cisco Smart Licensing registration, entitlement status, and renewal/registration path."
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "recommended_action": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file."
+    }
+  ],
+  "output_files": {
+    "parsed_csv": "C:\\Users\\ABCD\\Documents\\telecom-log-analyzer\\data\\phase4_outputs\\10.1.0.60 - Recent switch logs_phase4_parsed.csv",
+    "result_json": "C:\\Users\\ABCD\\Documents\\telecom-log-analyzer\\data\\phase4_outputs\\10.1.0.60 - Recent switch logs_phase4_result.json"
+  },
+  "errors": [],
+  "routing": {
+    "log_type": "network",
+    "parser_type": "cisco",
+    "reason": "Priority routing selected: network",
+    "scores": "{'network': 4, 'system': 0, 'security': 2}",
+    "cisco_syslog_hits": "39"
+  }
+}

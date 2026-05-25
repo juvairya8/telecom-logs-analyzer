@@ -1,0 +1,343 @@
+{
+  "status": "success",
+  "phase": "Phase 4 - Data Analyzer Agent",
+  "log_type": "network",
+  "parser_type": "cisco",
+  "generated_at": "2026-05-22T07:10:32Z",
+  "summary": {
+    "total_rows": 135,
+    "parsed_events": 133,
+    "unique_interfaces": 0,
+    "unique_users": 1,
+    "unique_log_types": 1,
+    "log_family_counts": {
+      "cisco": 133,
+      "cisco_partial": 2
+    },
+    "event_summary_top_10": [
+      {
+        "event_code": "IOSXE_INFRA-6-PROCPATH_CLIENT_HOG",
+        "count": 123
+      },
+      {
+        "event_code": "SEC_LOGIN-5-LOGIN_SUCCESS",
+        "count": 3
+      },
+      {
+        "event_code": "SYS-6-TTY_EXPIRE_TIMER",
+        "count": 3
+      },
+      {
+        "event_code": "SYS-6-LOGOUT",
+        "count": 3
+      },
+      {
+        "event_code": "SYS-5-CONFIG_I",
+        "count": 1
+      }
+    ],
+    "severity_summary": [
+      {
+        "severity": 5.0,
+        "count": 4
+      },
+      {
+        "severity": 6.0,
+        "count": 129
+      }
+    ],
+    "top_interfaces_10": [],
+    "top_users_10": [
+      {
+        "username": "divakard",
+        "count": 6
+      }
+    ],
+    "process_hog_stats": {
+      "count": 123.0,
+      "mean": 593.3983739837398,
+      "std": 246.96610704734624,
+      "min": 252.0,
+      "25%": 400.0,
+      "50%": 520.0,
+      "75%": 834.0,
+      "max": 1040.0
+    }
+  },
+  "anomalies": [
+    {
+      "issue_type": "Process Hog",
+      "severity": "Medium",
+      "entity": "10.1.1.16",
+      "evidence": "Processing time 1004 ms",
+      "recommendation": "Check switch CPU, process utilization, IOS-XE known bugs, control-plane load, and consider software upgrade if recurring.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Process Hog",
+      "severity": "Medium",
+      "entity": "10.1.1.16",
+      "evidence": "Processing time 1008 ms",
+      "recommendation": "Check switch CPU, process utilization, IOS-XE known bugs, control-plane load, and consider software upgrade if recurring.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Process Hog",
+      "severity": "Medium",
+      "entity": "10.1.1.16",
+      "evidence": "Processing time 1040 ms",
+      "recommendation": "Check switch CPU, process utilization, IOS-XE known bugs, control-plane load, and consider software upgrade if recurring.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Process Hog",
+      "severity": "Medium",
+      "entity": "10.1.1.16",
+      "evidence": "Processing time 956 ms",
+      "recommendation": "Check switch CPU, process utilization, IOS-XE known bugs, control-plane load, and consider software upgrade if recurring.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Process Hog",
+      "severity": "Medium",
+      "entity": "10.1.1.16",
+      "evidence": "Processing time 1012 ms",
+      "recommendation": "Check switch CPU, process utilization, IOS-XE known bugs, control-plane load, and consider software upgrade if recurring.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Process Hog",
+      "severity": "Medium",
+      "entity": "10.1.1.16",
+      "evidence": "Processing time 992 ms",
+      "recommendation": "Check switch CPU, process utilization, IOS-XE known bugs, control-plane load, and consider software upgrade if recurring.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Process Hog",
+      "severity": "Medium",
+      "entity": "10.1.1.16",
+      "evidence": "Processing time 904 ms",
+      "recommendation": "Check switch CPU, process utilization, IOS-XE known bugs, control-plane load, and consider software upgrade if recurring.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Process Hog",
+      "severity": "Medium",
+      "entity": "10.1.1.16",
+      "evidence": "Processing time 984 ms",
+      "recommendation": "Check switch CPU, process utilization, IOS-XE known bugs, control-plane load, and consider software upgrade if recurring.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Process Hog",
+      "severity": "Medium",
+      "entity": "10.1.1.16",
+      "evidence": "Processing time 1040 ms",
+      "recommendation": "Check switch CPU, process utilization, IOS-XE known bugs, control-plane load, and consider software upgrade if recurring.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Process Hog",
+      "severity": "Medium",
+      "entity": "10.1.1.16",
+      "evidence": "Processing time 936 ms",
+      "recommendation": "Check switch CPU, process utilization, IOS-XE known bugs, control-plane load, and consider software upgrade if recurring.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Process Hog",
+      "severity": "Medium",
+      "entity": "10.1.1.16",
+      "evidence": "Processing time 904 ms",
+      "recommendation": "Check switch CPU, process utilization, IOS-XE known bugs, control-plane load, and consider software upgrade if recurring.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Process Hog",
+      "severity": "Medium",
+      "entity": "10.1.1.16",
+      "evidence": "Processing time 1028 ms",
+      "recommendation": "Check switch CPU, process utilization, IOS-XE known bugs, control-plane load, and consider software upgrade if recurring.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Process Hog",
+      "severity": "Medium",
+      "entity": "10.1.1.16",
+      "evidence": "Processing time 944 ms",
+      "recommendation": "Check switch CPU, process utilization, IOS-XE known bugs, control-plane load, and consider software upgrade if recurring.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Process Hog",
+      "severity": "Medium",
+      "entity": "10.1.1.16",
+      "evidence": "Processing time 908 ms",
+      "recommendation": "Check switch CPU, process utilization, IOS-XE known bugs, control-plane load, and consider software upgrade if recurring.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Process Hog",
+      "severity": "Medium",
+      "entity": "10.1.1.16",
+      "evidence": "Processing time 928 ms",
+      "recommendation": "Check switch CPU, process utilization, IOS-XE known bugs, control-plane load, and consider software upgrade if recurring.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Process Hog",
+      "severity": "Medium",
+      "entity": "10.1.1.16",
+      "evidence": "Processing time 1024 ms",
+      "recommendation": "Check switch CPU, process utilization, IOS-XE known bugs, control-plane load, and consider software upgrade if recurring.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Process Hog",
+      "severity": "Medium",
+      "entity": "10.1.1.16",
+      "evidence": "Processing time 980 ms",
+      "recommendation": "Check switch CPU, process utilization, IOS-XE known bugs, control-plane load, and consider software upgrade if recurring.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Process Hog",
+      "severity": "Medium",
+      "entity": "10.1.1.16",
+      "evidence": "Processing time 1036 ms",
+      "recommendation": "Check switch CPU, process utilization, IOS-XE known bugs, control-plane load, and consider software upgrade if recurring.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Process Hog",
+      "severity": "Medium",
+      "entity": "10.1.1.16",
+      "evidence": "Processing time 956 ms",
+      "recommendation": "Check switch CPU, process utilization, IOS-XE known bugs, control-plane load, and consider software upgrade if recurring.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Process Hog",
+      "severity": "Medium",
+      "entity": "10.1.1.16",
+      "evidence": "Processing time 960 ms",
+      "recommendation": "Check switch CPU, process utilization, IOS-XE known bugs, control-plane load, and consider software upgrade if recurring.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "Config Change",
+      "severity": "Medium",
+      "entity": "Unknown user",
+      "evidence": "Configured from console by divakard on vty0 (10.110.5.157)",
+      "recommendation": "Validate user, source IP, change ticket, configuration diff, and whether the change aligns with maintenance window.",
+      "detector": "rule_based"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=None, interface=None, user=None, score=-0.1733",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "root@osool-infra-01:/var/log/switches#",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=None, interface=None, user=None, score=-0.1593",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "root@osool-infra-01:/var/log/switches# cat ip-10.1.1.16.log",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=SEC_LOGIN-5-LOGIN_SUCCESS, interface=None, user=divakard, score=-0.1015",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "Aug  6 09:40:53 10.1.1.16 446477: *Aug  6 09:52:36.986: %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: divakard] [Source: 10.110.5.157] [localport: 22] at 12:52:36 KSA Wed Aug 6 2025",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=SYS-5-CONFIG_I, interface=None, user=None, score=-0.1004",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "Aug  6 10:30:38 10.1.1.16 446532: *Aug  6 10:42:22.359: %SYS-5-CONFIG_I: Configured from console by divakard on vty0 (10.110.5.157)",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=SYS-6-TTY_EXPIRE_TIMER, interface=None, user=divakard, score=-0.0767",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "Aug  6 09:46:15 10.1.1.16 446485: *Aug  6 09:57:59.089: %SYS-6-TTY_EXPIRE_TIMER: (exec timer expired, tty 2 (10.110.5.157)), user divakard",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=SYS-6-LOGOUT, interface=None, user=None, score=-0.0570",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "Aug  6 09:46:15 10.1.1.16 446486: *Aug  6 09:57:59.090: %SYS-6-LOGOUT: User divakard has exited tty session 2(10.110.5.157)",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=SEC_LOGIN-5-LOGIN_SUCCESS, interface=None, user=divakard, score=-0.0455",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "Aug  6 10:29:19 10.1.1.16 446528: *Aug  6 10:41:03.252: %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: divakard] [Source: 10.110.5.157] [localport: 22] at 13:41:03 KSA Wed Aug 6 2025",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=SEC_LOGIN-5-LOGIN_SUCCESS, interface=None, user=divakard, score=-0.0455",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "Aug  6 10:18:07 10.1.1.16 446517: *Aug  6 10:29:50.243: %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: divakard] [Source: 10.110.5.157] [localport: 22] at 13:29:50 KSA Wed Aug 6 2025",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=SYS-6-TTY_EXPIRE_TIMER, interface=None, user=divakard, score=-0.0211",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "Aug  6 10:27:51 10.1.1.16 446526: *Aug  6 10:39:34.980: %SYS-6-TTY_EXPIRE_TIMER: (exec timer expired, tty 2 (10.110.5.157)), user divakard",
+      "detector": "ml_isolation_forest"
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "severity": "Medium",
+      "details": "Rare/unusual row: event=SYS-6-TTY_EXPIRE_TIMER, interface=None, user=divakard, score=-0.0211",
+      "recommendation": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.",
+      "raw_line": "Aug  6 10:35:40 10.1.1.16 446536: *Aug  6 10:47:23.587: %SYS-6-TTY_EXPIRE_TIMER: (exec timer expired, tty 2 (10.110.5.157)), user divakard",
+      "detector": "ml_isolation_forest"
+    }
+  ],
+  "recommendations": [
+    {
+      "issue_type": "Process Hog",
+      "recommended_action": "Check switch CPU, process utilization, IOS-XE known bugs, control-plane load, and consider software upgrade if recurring."
+    },
+    {
+      "issue_type": "Config Change",
+      "recommended_action": "Validate user, source IP, change ticket, configuration diff, and whether the change aligns with maintenance window."
+    },
+    {
+      "issue_type": "ML Anomaly",
+      "recommended_action": "Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file."
+    }
+  ],
+  "output_files": {
+    "parsed_csv": "C:\\Users\\ABCD\\Documents\\telecom-log-analyzer\\data\\phase4_outputs\\10.1.1.16 Switch logs_phase4_parsed.csv",
+    "result_json": "C:\\Users\\ABCD\\Documents\\telecom-log-analyzer\\data\\phase4_outputs\\10.1.1.16 Switch logs_phase4_result.json"
+  },
+  "errors": [],
+  "routing": {
+    "log_type": "network",
+    "parser_type": "cisco",
+    "reason": "Priority routing selected: network",
+    "scores": "{'network': 1, 'system': 0, 'security': 2}",
+    "cisco_syslog_hits": "133"
+  }
+}

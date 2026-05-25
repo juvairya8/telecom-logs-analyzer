@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'/>
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<title>Telecom Log Analyzer - Phase 4 Report</title>
+<style>
+    body { font-family: Arial, Helvetica, sans-serif; margin: 24px; color:#222; }
+    .topbar { display:flex; gap:14px; flex-wrap:wrap; align-items:baseline; }
+    .badge { padding:6px 10px; border-radius:999px; background:#f2f2f2; border:1px solid #e6e6e6; }
+    .grid { display:grid; grid-template-columns: repeat(4, minmax(180px,1fr)); gap:10px; }
+    .metric { border:1px solid #eee; border-radius:10px; padding:12px; background:#fff; }
+    .metric .k { color:#666; font-size:12px; }
+    .metric .v { font-size:18px; font-weight:700; margin-top:6px; }
+    .note { color:#666; font-size:13px; margin-top:8px; }
+    @media (max-width: 900px){ .grid { grid-template-columns: repeat(2, minmax(180px,1fr)); } }
+    </style>
+</head>
+<body>
+  <div class='topbar'>
+    <div style='font-size:22px;font-weight:800;'>Telecom Log Analyzer</div>
+    <div class='badge'>Phase 4 - Data Analyzer Agent</div>
+    <div class='badge'>Status: <b>success</b></div>
+    <div class='badge'>Log type: network</div>
+    <div class='badge'>Parser: cisco</div>
+  </div>
+
+  <div class='note'>Generated at: 2026-05-14T13:24:29Z<br/>Input: sample_telecom_logs.txt</div><div class='grid'><div class='metric'><div class='k'>Total rows</div><div class='v'>14</div></div><div class='metric'><div class='k'>Parsed events</div><div class='v'>13</div></div><div class='metric'><div class='k'>Unique interfaces</div><div class='v'>2</div></div><div class='metric'><div class='k'>Unique users</div><div class='v'>4</div></div></div><section style='margin:14px 0;'><h2 style='margin:6px 0 8px 0;font-size:18px;'>Summary (top signals)</h2><div><div style='overflow:auto;max-height:320px;border:1px solid #eee;border-radius:8px;'><table style='border-collapse:collapse;min-width:520px;width:100%;'><thead><tr><th style='border:1px solid #ddd;padding:6px;background:#f7f7f7;'>event_code</th><th style='border:1px solid #ddd;padding:6px;background:#f7f7f7;'>count</th></tr></thead><tbody><tr><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>LINK-3-UPDOWN</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>5</td></tr><tr><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>SEC_LOGIN-4-LOGIN_FAILED</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>3</td></tr><tr><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>LINEPROTO-5-UPDOWN</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>1</td></tr><tr><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>SEC_LOGIN-5-LOGIN_SUCCESS</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>1</td></tr><tr><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>SMART_LIC-3-EVAL_EXPIRED_WARNING</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>1</td></tr><tr><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>SYS-5-CONFIG_I</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>1</td></tr><tr><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>SYS-3-CPU_HOG</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>1</td></tr></tbody></table></div><div style='overflow:auto;max-height:320px;border:1px solid #eee;border-radius:8px;'><table style='border-collapse:collapse;min-width:520px;width:100%;'><thead><tr><th style='border:1px solid #ddd;padding:6px;background:#f7f7f7;'>severity</th><th style='border:1px solid #ddd;padding:6px;background:#f7f7f7;'>count</th></tr></thead><tbody><tr><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>3.0</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>7</td></tr><tr><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>4.0</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>3</td></tr><tr><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>5.0</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>3</td></tr></tbody></table></div><div style='overflow:auto;max-height:320px;border:1px solid #eee;border-radius:8px;'><table style='border-collapse:collapse;min-width:520px;width:100%;'><thead><tr><th style='border:1px solid #ddd;padding:6px;background:#f7f7f7;'>interface</th><th style='border:1px solid #ddd;padding:6px;background:#f7f7f7;'>count</th></tr></thead><tbody><tr><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>GigabitEthernet1/0/2</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>4</td></tr><tr><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>GigabitEthernet1/0/1</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>2</td></tr></tbody></table></div><div style='overflow:auto;max-height:320px;border:1px solid #eee;border-radius:8px;'><table style='border-collapse:collapse;min-width:520px;width:100%;'><thead><tr><th style='border:1px solid #ddd;padding:6px;background:#f7f7f7;'>username</th><th style='border:1px solid #ddd;padding:6px;background:#f7f7f7;'>count</th></tr></thead><tbody><tr><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>admin_jv</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>1</td></tr><tr><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>unknown_user</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>1</td></tr><tr><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>root</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>1</td></tr><tr><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>support</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>1</td></tr></tbody></table></div><div style='margin-top:10px;'><h3 style='margin:10px 0 6px 0;font-size:15px;'>Process hog stats</h3><pre style='background:#f7f7f7;border:1px solid #eee;border-radius:10px;padding:12px;overflow:auto;'>{}</pre></div></div></section><section style='margin:14px 0;'><h2 style='margin:6px 0 8px 0;font-size:18px;'>Anomalies (5)</h2><div style='overflow:auto;max-height:320px;border:1px solid #eee;border-radius:8px;'><table style='border-collapse:collapse;min-width:520px;width:100%;'><thead><tr><th style='border:1px solid #ddd;padding:6px;background:#f7f7f7;'>issue_type</th><th style='border:1px solid #ddd;padding:6px;background:#f7f7f7;'>severity</th><th style='border:1px solid #ddd;padding:6px;background:#f7f7f7;'>entity</th><th style='border:1px solid #ddd;padding:6px;background:#f7f7f7;'>evidence</th><th style='border:1px solid #ddd;padding:6px;background:#f7f7f7;'>recommendation</th><th style='border:1px solid #ddd;padding:6px;background:#f7f7f7;'>detector</th></tr></thead><tbody><tr><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>Interface Flap</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>High</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>GigabitEthernet1/0/2</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>4 up/down or line protocol state changes found</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>Check cable, SFP/transceiver, remote peer, interface counters, speed/duplex, and port-channel configuration.</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>rule_based</td></tr><tr><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>Config Change</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>Medium</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>Unknown user</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>Configured from console by admin_jv on vty0 (192.168.1.50)</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>Validate user, source IP, change ticket, configuration diff, and whether the change aligns with maintenance window.</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>rule_based</td></tr><tr><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>License Warning</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>Low</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>Unknown device</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>Evaluation period expired for feature &#x27;IP_Base&#x27;. Please register.</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>Check Cisco Smart Licensing registration, entitlement status, and renewal/registration path.</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>rule_based</td></tr><tr><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>ML Anomaly</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>Medium</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'></td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'></td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>ml_isolation_forest</td></tr><tr><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>ML Anomaly</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>Medium</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'></td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'></td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>ml_isolation_forest</td></tr></tbody></table></div></section><section style='margin:14px 0;'><h2 style='margin:6px 0 8px 0;font-size:18px;'>Recommendations (4)</h2><div style='overflow:auto;max-height:320px;border:1px solid #eee;border-radius:8px;'><table style='border-collapse:collapse;min-width:520px;width:100%;'><thead><tr><th style='border:1px solid #ddd;padding:6px;background:#f7f7f7;'>issue_type</th><th style='border:1px solid #ddd;padding:6px;background:#f7f7f7;'>recommended_action</th></tr></thead><tbody><tr><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>Interface Flap</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>Check cable, SFP/transceiver, remote peer, interface counters, speed/duplex, and port-channel configuration.</td></tr><tr><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>Config Change</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>Validate user, source IP, change ticket, configuration diff, and whether the change aligns with maintenance window.</td></tr><tr><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>License Warning</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>Check Cisco Smart Licensing registration, entitlement status, and renewal/registration path.</td></tr><tr><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>ML Anomaly</td><td style='border:1px solid #ddd;padding:6px;vertical-align:top;'>Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.</td></tr></tbody></table></div></section><section style='margin:14px 0;'><h2 style='margin:6px 0 8px 0;font-size:18px;'>Routing details</h2><pre style='background:#f7f7f7;border:1px solid #eee;border-radius:10px;padding:12px;overflow:auto;'>{
+  &quot;log_type&quot;: &quot;network&quot;,
+  &quot;parser_type&quot;: &quot;cisco&quot;,
+  &quot;reason&quot;: &quot;Priority routing selected: network&quot;,
+  &quot;scores&quot;: &quot;{&#x27;network&#x27;: 4, &#x27;system&#x27;: 0, &#x27;security&#x27;: 3}&quot;,
+  &quot;cisco_syslog_hits&quot;: &quot;13&quot;
+}</pre></section><section style='margin:14px 0;'><h2 style='margin:6px 0 8px 0;font-size:18px;'>Raw Phase 4 JSON</h2><pre style='background:#f7f7f7;border:1px solid #eee;border-radius:10px;padding:12px;overflow:auto;'>{
+  &quot;status&quot;: &quot;success&quot;,
+  &quot;phase&quot;: &quot;Phase 4 - Data Analyzer Agent&quot;,
+  &quot;log_type&quot;: &quot;network&quot;,
+  &quot;parser_type&quot;: &quot;cisco&quot;,
+  &quot;generated_at&quot;: &quot;2026-05-14T13:24:29Z&quot;,
+  &quot;summary&quot;: {
+    &quot;total_rows&quot;: 14,
+    &quot;parsed_events&quot;: 13,
+    &quot;unique_interfaces&quot;: 2,
+    &quot;unique_users&quot;: 4,
+    &quot;unique_log_types&quot;: 1,
+    &quot;log_family_counts&quot;: {
+      &quot;cisco&quot;: 13,
+      &quot;cisco_partial&quot;: 1
+    },
+    &quot;event_summary_top_10&quot;: [
+      {
+        &quot;event_code&quot;: &quot;LINK-3-UPDOWN&quot;,
+        &quot;count&quot;: 5
+      },
+      {
+        &quot;event_code&quot;: &quot;SEC_LOGIN-4-LOGIN_FAILED&quot;,
+        &quot;count&quot;: 3
+      },
+      {
+        &quot;event_code&quot;: &quot;LINEPROTO-5-UPDOWN&quot;,
+        &quot;count&quot;: 1
+      },
+      {
+        &quot;event_code&quot;: &quot;SEC_LOGIN-5-LOGIN_SUCCESS&quot;,
+        &quot;count&quot;: 1
+      },
+      {
+        &quot;event_code&quot;: &quot;SMART_LIC-3-EVAL_EXPIRED_WARNING&quot;,
+        &quot;count&quot;: 1
+      },
+      {
+        &quot;event_code&quot;: &quot;SYS-5-CONFIG_I&quot;,
+        &quot;count&quot;: 1
+      },
+      {
+        &quot;event_code&quot;: &quot;SYS-3-CPU_HOG&quot;,
+        &quot;count&quot;: 1
+      }
+    ],
+    &quot;severity_summary&quot;: [
+      {
+        &quot;severity&quot;: 3.0,
+        &quot;count&quot;: 7
+      },
+      {
+        &quot;severity&quot;: 4.0,
+        &quot;count&quot;: 3
+      },
+      {
+        &quot;severity&quot;: 5.0,
+        &quot;count&quot;: 3
+      }
+    ],
+    &quot;top_interfaces_10&quot;: [
+      {
+        &quot;interface&quot;: &quot;GigabitEthernet1/0/2&quot;,
+        &quot;count&quot;: 4
+      },
+      {
+        &quot;interface&quot;: &quot;GigabitEthernet1/0/1&quot;,
+        &quot;count&quot;: 2
+      }
+    ],
+    &quot;top_users_10&quot;: [
+      {
+        &quot;username&quot;: &quot;admin_jv&quot;,
+        &quot;count&quot;: 1
+      },
+      {
+        &quot;username&quot;: &quot;unknown_user&quot;,
+        &quot;count&quot;: 1
+      },
+      {
+        &quot;username&quot;: &quot;root&quot;,
+        &quot;count&quot;: 1
+      },
+      {
+        &quot;username&quot;: &quot;support&quot;,
+        &quot;count&quot;: 1
+      }
+    ],
+    &quot;process_hog_stats&quot;: {}
+  },
+  &quot;anomalies&quot;: [
+    {
+      &quot;issue_type&quot;: &quot;Interface Flap&quot;,
+      &quot;severity&quot;: &quot;High&quot;,
+      &quot;entity&quot;: &quot;GigabitEthernet1/0/2&quot;,
+      &quot;evidence&quot;: &quot;4 up/down or line protocol state changes found&quot;,
+      &quot;recommendation&quot;: &quot;Check cable, SFP/transceiver, remote peer, interface counters, speed/duplex, and port-channel configuration.&quot;,
+      &quot;detector&quot;: &quot;rule_based&quot;
+    },
+    {
+      &quot;issue_type&quot;: &quot;Config Change&quot;,
+      &quot;severity&quot;: &quot;Medium&quot;,
+      &quot;entity&quot;: &quot;Unknown user&quot;,
+      &quot;evidence&quot;: &quot;Configured from console by admin_jv on vty0 (192.168.1.50)&quot;,
+      &quot;recommendation&quot;: &quot;Validate user, source IP, change ticket, configuration diff, and whether the change aligns with maintenance window.&quot;,
+      &quot;detector&quot;: &quot;rule_based&quot;
+    },
+    {
+      &quot;issue_type&quot;: &quot;License Warning&quot;,
+      &quot;severity&quot;: &quot;Low&quot;,
+      &quot;entity&quot;: &quot;Unknown device&quot;,
+      &quot;evidence&quot;: &quot;Evaluation period expired for feature &#x27;IP_Base&#x27;. Please register.&quot;,
+      &quot;recommendation&quot;: &quot;Check Cisco Smart Licensing registration, entitlement status, and renewal/registration path.&quot;,
+      &quot;detector&quot;: &quot;rule_based&quot;
+    },
+    {
+      &quot;issue_type&quot;: &quot;ML Anomaly&quot;,
+      &quot;severity&quot;: &quot;Medium&quot;,
+      &quot;details&quot;: &quot;Rare/unusual row: event=None, interface=None, user=None, score=-0.0765&quot;,
+      &quot;recommendation&quot;: &quot;Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.&quot;,
+      &quot;raw_line&quot;: &quot;Log Buffer (8192 bytes):&quot;,
+      &quot;detector&quot;: &quot;ml_isolation_forest&quot;
+    },
+    {
+      &quot;issue_type&quot;: &quot;ML Anomaly&quot;,
+      &quot;severity&quot;: &quot;Medium&quot;,
+      &quot;details&quot;: &quot;Rare/unusual row: event=LINEPROTO-5-UPDOWN, interface=GigabitEthernet1/0/1, user=None, score=-0.0015&quot;,
+      &quot;recommendation&quot;: &quot;Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.&quot;,
+      &quot;raw_line&quot;: &quot;*May 10 08:15:23.112: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet1/0/1, changed state to down&quot;,
+      &quot;detector&quot;: &quot;ml_isolation_forest&quot;
+    }
+  ],
+  &quot;recommendations&quot;: [
+    {
+      &quot;issue_type&quot;: &quot;Interface Flap&quot;,
+      &quot;recommended_action&quot;: &quot;Check cable, SFP/transceiver, remote peer, interface counters, speed/duplex, and port-channel configuration.&quot;
+    },
+    {
+      &quot;issue_type&quot;: &quot;Config Change&quot;,
+      &quot;recommended_action&quot;: &quot;Validate user, source IP, change ticket, configuration diff, and whether the change aligns with maintenance window.&quot;
+    },
+    {
+      &quot;issue_type&quot;: &quot;License Warning&quot;,
+      &quot;recommended_action&quot;: &quot;Check Cisco Smart Licensing registration, entitlement status, and renewal/registration path.&quot;
+    },
+    {
+      &quot;issue_type&quot;: &quot;ML Anomaly&quot;,
+      &quot;recommended_action&quot;: &quot;Review this event because its combination of severity, event type, interface/user, and message pattern is unusual compared to the rest of the file.&quot;
+    }
+  ],
+  &quot;output_files&quot;: {
+    &quot;parsed_csv&quot;: &quot;data\\reports\\sample_telecom_logs_phase4_parsed.csv&quot;,
+    &quot;result_json&quot;: &quot;data\\reports\\sample_telecom_logs_phase4_result.json&quot;
+  },
+  &quot;errors&quot;: [],
+  &quot;routing&quot;: {
+    &quot;log_type&quot;: &quot;network&quot;,
+    &quot;parser_type&quot;: &quot;cisco&quot;,
+    &quot;reason&quot;: &quot;Priority routing selected: network&quot;,
+    &quot;scores&quot;: &quot;{&#x27;network&#x27;: 4, &#x27;system&#x27;: 0, &#x27;security&#x27;: 3}&quot;,
+    &quot;cisco_syslog_hits&quot;: &quot;13&quot;
+  }
+}</pre></section></body></html>

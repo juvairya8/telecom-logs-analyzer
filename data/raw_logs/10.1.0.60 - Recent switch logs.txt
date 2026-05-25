@@ -1,0 +1,42 @@
+Log Buffer (4096 bytes):
+2: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet1/0/9, changed state to down
+*Aug 18 15:02:24.846: %LINK-3-UPDOWN: Interface GigabitEthernet1/0/9, changed state to down
+*Aug 19 14:57:14.119: %SMART_LIC-3-EVAL_EXPIRED_WARNING: Evaluation period expired on Mar 23 09:40:24 2022 KSA
+*Aug 26 14:57:17.054: %SMART_LIC-3-EVAL_EXPIRED_WARNING: Evaluation period expired on Mar 23 09:40:24 2022 KSA
+*Aug 29 00:36:16.202: %LINK-3-UPDOWN: Interface GigabitEthernet1/0/7, changed state to up
+*Aug 29 00:36:17.200: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet1/0/7, changed state to up
+*Aug 30 20:42:28.090: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet1/0/17, changed state to down
+*Aug 30 20:42:29.090: %LINK-3-UPDOWN: Interface GigabitEthernet1/0/17, changed state to down
+*Aug 30 20:42:45.910: %ILPOWER-5-DETECT: Interface Gi1/0/17: Power Device detected: IEEE PD
+*Aug 30 20:42:46.911: %ILPOWER-5-POWER_GRANTED: Interface Gi1/0/17: Power granted
+*Aug 30 20:42:50.026: %LINK-3-UPDOWN: Interface GigabitEthernet1/0/17, changed state to up
+*Aug 30 20:42:51.026: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet1/0/17, changed state to up
+*Aug 30 20:42:59.919: %ILPOWER-5-IEEE_DISCONNECT: Interface Gi1/0/17: PD removed
+*Aug 30 20:43:00.289: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet1/0/17, changed state to down
+*Aug 30 20:43:01.293: %LINK-3-UPDOWN: Interface GigabitEthernet1/0/17, changed state to down
+*Sep  2 14:57:19.913: %SMART_LIC-3-EVAL_EXPIRED_WARNING: Evaluation period expired on Mar 23 09:40:24 2022 KSA
+*Sep  6 09:05:43.213: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet1/0/7, changed state to down
+*Sep  6 09:05:44.217: %LINK-3-UPDOWN: Interface GigabitEthernet1/0/7, changed state to down
+*Sep  6 09:07:56.637: %LINK-3-UPDOWN: Interface GigabitEthernet1/0/7, changed state to up
+*Sep  6 09:07:57.638: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet1/0/7, changed state to up
+*Sep  9 14:57:22.842: %SMART_LIC-3-EVAL_EXPIRED_WARNING: Evaluation period expired on Mar 23 09:40:24 2022 KSA
+*Sep 16 14:57:25.682: %SMART_LIC-3-EVAL_EXPIRED_WARNING: Evaluation period expired on Mar 23 09:40:24 2022 KSA
+*Sep 17 03:37:06.746: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet1/0/7, changed state to down
+*Sep 17 03:37:07.745: %LINK-3-UPDOWN: Interface GigabitEthernet1/0/7, changed state to down
+*Sep 17 03:37:16.437: %LINK-3-UPDOWN: Interface GigabitEthernet1/0/7, changed state to up
+*Sep 17 03:37:17.438: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet1/0/7, changed state to up
+*Sep 17 06:10:39.873: %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: divakard] [Source: 10.110.5.251] [localport: 22] at 09:10:39 KSA Wed Sep 17 2025
+*Sep 17 06:10:57.962: %LINK-5-CHANGED: Interface GigabitEthernet1/0/7, changed state to administratively down
+*Sep 17 06:10:58.962: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet1/0/7, changed state to down
+*Sep 17 06:10:59.662: %SYS-5-CONFIG_I: Configured from console by divakard on vty0 (10.110.5.251)
+*Sep 17 06:11:00.233: %LINK-3-UPDOWN: Interface GigabitEthernet1/0/7, changed state to down
+*Sep 17 06:11:02.321: %LINK-3-UPDOWN: Interface GigabitEthernet1/0/7, changed state to up
+*Sep 17 06:11:03.321: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet1/0/7, changed state to up
+*Sep 17 06:17:47.089: %SYS-6-TTY_EXPIRE_TIMER: (exec timer expired, tty 2 (10.110.5.251)), user divakard
+*Sep 17 06:17:47.090: %SYS-6-LOGOUT: User divakard has exited tty session 2(10.110.5.251)
+*Sep 17 06:22:12.283: %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: divakard] [Source: 10.110.5.251] [localport: 22] at 09:22:12 KSA Wed Sep 17 2025
+*Sep 17 06:27:47.113: %SYS-6-TTY_EXPIRE_TIMER: (exec timer expired, tty 2 (10.110.5.251)), user divakard
+*Sep 17 06:27:47.114: %SYS-6-LOGOUT: User divakard has exited tty session 2(10.110.5.251)
+*Sep 17 07:21:50.408: %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: divakard] [Source: 10.110.5.251] [localport: 22] at 10:21:50 KSA Wed Sep 17 2025
+IT01ASFLB2R7S01#
+IT01ASFLB2R7S01#
